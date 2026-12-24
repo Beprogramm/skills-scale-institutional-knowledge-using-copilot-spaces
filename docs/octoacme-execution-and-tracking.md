@@ -22,11 +22,16 @@ Guidance for managing day-to-day execution and tracking progress toward project 
 - End-to-end smoke tests for critical flows before release
 - Security scanning in CI
 - Manual QA for feature acceptance when needed
+- QA / Test Engineers coordinate risk-based coverage and report results; Developers remain responsible for testing and fixing their changes
+- UX practitioners and Security / Privacy specialists contribute relevant usability, accessibility, security, and privacy acceptance needs
+- DevOps / SRE supports test environments and operational validation for reliability-sensitive changes
 
 ## Reporting & Metrics
 - Track velocity and burndown
 - Monitor success metrics identified in the Project One-pager
 - Use dashboards for key signals (errors, latency, usage)
+- Product Managers own product outcome interpretation, with Data / Analytics specialists supporting instrumentation, data quality, and analysis
+- DevOps / SRE supports service-health signals; share relevant findings with the delivery team and Project Manager
 
 ## Blocker Escalation
 - Level 1: Team-level triage in daily standup

@@ -6,6 +6,8 @@ This documentation set describes how OctoAcme initiates, plans, executes, releas
 
 OctoAcme uses customer-first, iterative delivery with clear ownership, data-informed decisions, and psychological safety. Projects are guided by a named Project Manager and Product Lead, with Developers and QA/Testing teams working from measurable outcomes and explicit acceptance criteria.
 
+Depending on scope and risk, teams also involve UX/research, DevOps/SRE, security/privacy, and data/analytics specialists. Initiation and planning should identify an owner for each needed responsibility, including when coverage is shared or a capability gap needs follow-up.
+
 ## Project management process summary
 
 Projects begin with initiation: the team validates a business need through a project one-pager, identifies stakeholders and champions, defines success metrics and a high-level timeline, assesses initial risks and resource needs, and decides whether to move into planning. A kickoff then turns the approved initiative into prioritized, estimable backlog items with owners, acceptance criteria, dependencies, a Definition of Done, milestones, and a release plan.

@@ -15,6 +15,7 @@ Turn an approved initiative into an actionable plan and backlog for delivery.
 4. Define Definition of Done (DoD)
 5. Identify dependencies and integration points
 6. Create release plan and milestone map
+7. Confirm role owners and handoffs for user research/design, testing, operations, security/privacy, and analytics as needed
 
 ## Backlog Item Template
 - Title:
@@ -29,6 +30,8 @@ Turn an approved initiative into an actionable plan and backlog for delivery.
 - Timebox planning to agreed sprint length
 - Pull items that meet DoD and have clear acceptance criteria
 - Ensure team capacity is respected
+- Confirm each required specialist responsibility has a named owner, whether dedicated, shared, or combined with another role
+- Include relevant design, test, security/privacy, operational, and measurement needs in acceptance criteria and the Definition of Done
 
 ## Risk & Dependency Management
 - Capture in Risk Register:
@@ -41,3 +44,4 @@ Turn an approved initiative into an actionable plan and backlog for delivery.
 - [ ] Release timeline and milestones agreed
 - [ ] Definition of Done documented
 - [ ] Initial test plan / QA approach drafted
+- [ ] Role owners, specialist capacity, and cross-role handoffs agreed
