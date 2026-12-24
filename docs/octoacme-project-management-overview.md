@@ -17,8 +17,14 @@ Applies to all cross-functional projects that deliver product features, services
 - Project Manager (PM): coordinates delivery, schedules, risk, communications.
 - Product Manager (PdM): defines outcomes, prioritizes backlog, and measures success.
 - Developers: implement features, collaborate on design and testability.
-- QA/Testing: validate quality and acceptance criteria.
+- UX/UI Designer or UX Researcher: validates user needs and shapes usable, accessible experiences.
+- QA / Test Engineer: plans and performs quality and acceptance validation.
+- DevOps / Site Reliability Engineer (SRE): supports deployment, observability, and operational readiness.
+- Security / Privacy Specialist: advises on security, privacy, and data-handling requirements and risks.
+- Data / Analytics Specialist: supports instrumentation, data quality, and outcome measurement.
 - Stakeholders: provide inputs and approvals.
+
+Specialist roles may be dedicated, shared, or combined according to project scope and risk. Confirm a named owner for each needed responsibility during initiation and planning, and document any gaps or handoffs.
 
 ## Key Artifacts
 - Project Charter / One-pager
